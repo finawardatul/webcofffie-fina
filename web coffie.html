@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Nanaw - Toko Kopi Online</title>
+  <meta name="description" content="Coffee Corner - Penjualan kopi spesialti, biji & bubuk. Harga, label, nomor HP, alamat, dan informasi lengkap." />
+  <style>
+    :root{--accent:#6b4226;--light:#f7f5f2;--muted:#6b6b6b}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; color:#222; background:var(--light)}
+    header{background:linear-gradient(90deg,#3c2f2f,#6b4226); color:white; padding:28px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .brand h1{margin:0;font-size:24px}
+    .hero{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-top:14px}
+    .hero .intro{max-width:620px}
+    .hero p{color:#efe7df}
+    .btn{display:inline-block;background:var(--light);color:var(--accent);padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+    nav{margin-top:12px}
+    nav a{color:#efe7df;margin-right:12px;text-decoration:none}
+
+    /* Product grid */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+    .card{background:white;border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(17,11,8,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .card h3{margin:10px 0 6px;font-size:18px}
+    .price{font-weight:700;color:var(--accent);font-size:18px}
+    .label{display:inline-block;background:#e9d8d0;color:#5a3b2b;padding:6px 8px;border-radius:6px;font-size:12px;margin-right:6px}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .contact{background:white;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(17,11,8,0.06)}
+
+    footer{margin-top:28px;padding:30px 0;color:#fff;background:linear-gradient(90deg,#6b4226,#3c2f2f)}
+    .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+    /* responsive */
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)} .hero{flex-direction:column;align-items:flex-start}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr} .brand h1{font-size:18px} .hero img{max-width:100%;height:auto}}
+
+    .badge{font-size:12px;padding:6px 8px;border-radius:6px;background:#f3efec}
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{margin-bottom:8px}
+
+    .topbar{display:flex;justify-content:flex-end;gap:12px;font-size:14px;color:#efe7df}
+
+    .search{margin-left:auto}
+    .phone-cta{background:#fff;color:var(--accent);padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div>
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#efe7df"/><path d="M6 10c0 3 3 5 6 5s6-2 6-5v-2H6v2z" fill="#6b4226"/></svg>
+        </div>
+        <div>
+          <h1>Coffee Corner</h1>
+          <div style="font-size:13px;color:#f1dcca">Kopi spesialti — biji & bubuk | Pengiriman ke seluruh Indonesia</div>
+        </div>
+        <div class="topbar" style="margin-left:auto;align-items:center">
+          <div>Jam buka: Sen–Mgg 08:00–20:00</div>
+        </div>
+      </div>
+
+      <nav style="margin-top:12px">
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="hero">
+        <div class="intro">
+          <h2 style="margin:0 0 8px;color:#fff">Nikmati kopi terbaik — langsung dari biji</h2>
+          <p>Kami menjual kopi Arabika & Robusta pilihan, dipanggang segar dan dikemas rapi. Pilih dari biji utuh atau bubuk, paket hemat, atau langganan bulanan.</p>
+          <p><a class="btn" href="#produk">Lihat Produk</a> <a href="https://wa.me/6281234567890" class="btn" style="background:transparent;border:2px solid #efe7df;color:#efe7df;margin-left:8px">Chat WhatsApp</a></p>
+        </div>
+        <img src="profl kopi.jpeg" alt="kopi" style="width:320px;border-radius:12px;object-fit:cover">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="produk">
+      <h2 style="margin-top:18px">Produk Unggulan</h2>
+      <div class="grid">
+        <!-- Product 1 -->
+        <article class="card">
+          <img src="americano.jpeg" alt="coffie americano">
+          <h3> coffie americano - 250g</h3>
+          <div>
+            <span class="label">Americano</span>
+            <span class="badge">Medium Roast</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">kopi yang dibuat dengan menambahkan air panas ke espresso. Rasanya lebih ringan dibanding espresso, tetapi tetap memiliki aroma dan karakter kopi yang kuat</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp27.000</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-AG250</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Stok: 24</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20order%20Kopi%20Arabika%20Gayo%20250g" class="btn">Beli via WA</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="card">
+          <img src="espreso.jpeg" alt="Kopi espreso">
+          <h3>coffie espreso- 500g</h3>
+          <div>
+            <span class="label">Espreso</span>
+            <span class="badge">Dark Roast</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">kopi yang dibuat dengan mengekstraksi bubuk kopi halus menggunakan tekanan tinggi (sekitar 9 bar) selama 25–30 detik. Hasilnya adalah minuman kopi yang sangat pekat, aromanya kuat</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp56.000</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-RL500</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Stok: 15</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20order%20Kopi%20Robusta%20Lampung%20500g" class="btn">Beli via WA</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="card">
+          <img src="download (11).jpeg" alt="coffie late">
+          <h3>coffie late - 250g</h3>
+          <div>
+            <span class="label">Late</span>
+            <span class="badge">Blend</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">kopi yang dibuat dari satu shot espresso yang dicampur dengan susu panas dalam jumlah banyak, lalu diberi sedikit foam di bagian atas. Rasanya lembut, creamy, dan tidak sepahit espresso karena dominan susu..</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp79.000</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-EB250</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Stok: 30</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20order%20Espresso%20Blend%20250g" class="btn">Beli via WA</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="card">
+          <img src="flat white.jpeg" alt="flat white">
+          <h3>coffie flat white - 200g</h3>
+          <div>
+            <span class="label">flat white</span>
+            <span class="badge">Light-Medium</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">minuman kopi yang dibuat dari espresso yang dipadukan dengan susu steam (micofroam) dalam jumlah lebih sedikit dibanding latte.</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp75.000</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-SF200</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Stok: 12</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20order%20Single%20Origin%20Flores%20200g" class="btn">Beli via WA</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="card">
+          <img src="kopi mocha.jpeg" alt="Kopi mocha">
+          <h3>coffie mocha - 1kg</h3>
+          <div>
+            <span class="label">mocha</span>
+            <span class="badge">Hemat</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">kopi yang merupakan kombinasi dari espresso, susu panas, dan cokelat (bubuk cokelat atau sirup cokelat). Rasanya manis, creamy.</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp386.000 / bulan</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-LG1K</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Terbatas</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20berlangganan%20Paket%20Langganan%20Bulanan" class="btn">Langganan via WA</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="card">
+          <img src="kopi susu.jpeg" alt="Merch & Grinder">
+          <h3>coffie susu</h3>
+          <div>
+            <span class="label">kopi susu</span>
+            <span class="badge">Bundle</span>
+          </div>
+          <p style="margin:8px 0 0;color:var(--muted);font-size:14px">minuman yang dibuat dari campuran kopi hitam (bisa espresso atau kopi tubruk) dengan susu, baik susu segar, susu evaporasi, maupun susu kental manis.</p>
+          <div class="meta">
+            <div>
+              <div class="price">Rp286.000</div>
+              <div style="font-size:13px;color:#7a7a7a">SKU: CC-PKGFP</div>
+            </div>
+            <div style="text-align:right">
+              <div style="margin-bottom:8px">Stok: 8</div>
+              <a href="https://wa.me/6281234567890?text=Saya%20mau%20order%20Paket%20French%20Press%20%2B%20Grinder" class="btn">Beli via WA</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="tentang" style="margin-top:6px">
+      <h2>Tentang Coffee Corner</h2>
+      <p style="color:var(--muted)">Coffee Corner berdiri sejak 2020 dengan misi memperkenalkan kopi spesialti Indonesia. Kami memilih biji dari petani mitra, memanggang dalam batch kecil, dan mengirimkan dalam kemasan kedap udara untuk menjaga kesegaran.</p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px">
+        <div class="contact">
+          <h3>Detail Toko</h3>
+          <ul class="contact-list">
+            <li><strong>Alamat:</strong> Jl. Kopi Sejahtera No.88, Kota Kopi, Jawa Barat</li>
+            <li><strong>No. HP / WA:</strong> <a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+            <li><strong>Email:</strong> info@coffeecorner.id</li>
+            <li><strong>Jam Operasional:</strong> Senin–Minggu, 08:00–20:00</li>
+            <li><strong>Metode Pembayaran:</strong> Transfer bank (BNI/BRI/GoPay/OVO)</li>
+          </ul>
+        </div>
+        <div class="contact">
+          <h3>Pengiriman & Returns</h3>
+          <ul class="contact-list">
+            <li>Pengiriman via JNE, SiCepat, dan J&T. Estimasi 1–5 hari kerja (tergantung lokasi).</li>
+            <li>Gratis ongkir untuk pembelian > Rp300.000 (wilayah Jabodetabek).</li>
+            <li>Retur diterima dalam 3 hari jika produk rusak. Foto bukti wajib.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" style="margin-top:18px">
+      <h2>Kontak & Lokasi</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+        <div class="contact">
+          <h3>Hubungi Kami</h3>
+          <p style="color:var(--muted)">Untuk pemesanan cepat: klik tombol WhatsApp atau telepon nomor kami.</p>
+          <p><a class="phone-cta" href="tel:+6281234567890">📞 +62 812-3456-7890</a> <a class="btn" href="https://wa.me/6281234567890" style="margin-left:8px">Chat WA</a></p>
+
+          <h4 style="margin-top:12px">Form Kontak</h4>
+          <form action="#" onsubmit="event.preventDefault();alert('Terima kasih — pesan Anda telah dikirim (simulasi).');" style="display:grid;gap:8px">
+            <input type="text" name="nama" placeholder="Nama" required style="padding:8px;border-radius:6px;border:1px solid #ddd">
+            <input type="email" name="email" placeholder="Email" style="padding:8px;border-radius:6px;border:1px solid #ddd">
+            <textarea name="pesan" placeholder="Pesan / order" rows="4" style="padding:8px;border-radius:6px;border:1px solid #ddd"></textarea>
+            <button class="btn" style="width:160px">Kirim</button>
+          </form>
+        </div>
+
+        <div>
+          <h3>Lokasi</h3>
+          <p style="color:var(--muted)">Toko fisik kami berlokasi di Jawa Barat. Gunakan petunjuk arah Google Maps untuk menemukan lokasi.</p>
+          <!-- Placeholder map iframe. Ganti src dengan embed map alamat asli jika tersedia -->
+          <div style="border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(17,11,8,0.06)">
+            <iframe width="100%" height="260" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Jl.+Kopi+Sejahtera+No.88,+Kota+Kopi&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 style="margin:0 0 8px">Coffee Corner</h3>
+          <div style="color:#f1d2c1">Jl. Kopi Sejahtera No.88, Kota Kopi, Jawa Barat</div>
+          <div style="margin-top:8px">📞 +62 812-3456-7890 | ✉️ info@coffeecorner.id</div>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px">Informasi</h3>
+          <div style="color:#f1d2c1">Pengiriman | Pembayaran | Kebijakan Retur</div>
+          <div style="margin-top:12px;color:#f1d2c1">© "Coffee Corner" 2025. All rights reserved.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
